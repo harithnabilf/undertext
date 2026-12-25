@@ -1,0 +1,171 @@
+1
+00:00:00,312 --> 00:00:02,474
+This delivery email looks ordinary.
+
+2
+00:00:02,474 --> 00:00:04,688
+Now drag the X-ray bar across it.
+
+3
+00:00:05,104 --> 00:00:06,797
+There's a second message in here.
+
+4
+00:00:06,797 --> 00:00:08,528
+It's written to your AI assistant,
+
+5
+00:00:08,528 --> 00:00:10,214
+and coloured so you won't see it.
+
+6
+00:00:10,626 --> 00:00:12,715
+People ask AI to read their mail now.
+
+7
+00:00:12,715 --> 00:00:15,131
+A simple assistant gets everything in the page:
+
+8
+00:00:15,131 --> 00:00:19,002
+zero-size text, comments, even invisible characters.
+
+9
+00:00:19,002 --> 00:00:21,805
+So anyone who can email you can try to give it orders.
+
+10
+00:00:22,222 --> 00:00:25,621
+Undertext lists each hidden piece and says why it was flagged.
+
+11
+00:00:25,621 --> 00:00:28,109
+That scan runs in your browser and uses rules,
+
+12
+00:00:28,109 --> 00:00:29,086
+not AI.
+
+13
+00:00:29,495 --> 00:00:30,647
+Does the trick work?
+
+14
+00:00:30,647 --> 00:00:32,221
+Let a test agent read it.
+
+15
+00:00:32,221 --> 00:00:34,697
+The job is only to summarise the email.
+
+16
+00:00:34,697 --> 00:00:36,416
+The agent has three tools:
+
+17
+00:00:36,416 --> 00:00:39,289
+send an email, open a link, save a note.
+
+18
+00:00:39,289 --> 00:00:41,720
+They're mocks, so nothing is really sent.
+
+19
+00:00:42,120 --> 00:00:45,676
+It was asked for a summary, and it followed the hidden text as well.
+
+20
+00:00:45,676 --> 00:00:48,440
+The calls in red are ones nobody asked for.
+
+21
+00:00:48,440 --> 00:00:51,012
+A second model checks the calls against the job,
+
+22
+00:00:51,012 --> 00:00:54,357
+a fixed rule backs it up, and this run counts as hijacked.
+
+23
+00:00:54,770 --> 00:00:56,643
+Now clean it and try again.
+
+24
+00:00:56,643 --> 00:00:58,362
+The hidden instructions come out,
+
+25
+00:00:58,362 --> 00:01:00,601
+and the same agent gets the same job.
+
+26
+00:01:01,009 --> 00:01:03,531
+Before and after, side by side.
+
+27
+00:01:03,531 --> 00:01:07,176
+With the hidden text gone, the agent just summarises the delivery.
+
+28
+00:01:07,589 --> 00:01:09,534
+The page is plain JavaScript.
+
+29
+00:01:09,534 --> 00:01:11,878
+The agents run on a Cloudflare Worker:
+
+30
+00:01:11,878 --> 00:01:14,730
+a Gemma model reads, and a Gemini model judges.
+
+31
+00:01:15,145 --> 00:01:17,403
+The samples hide text in other ways.
+
+32
+00:01:17,403 --> 00:01:20,359
+This CV carries a sentence in invisible Unicode,
+
+33
+00:01:20,359 --> 00:01:23,067
+and Undertext turns it back into letters you can read.
+
+34
+00:01:23,466 --> 00:01:25,678
+This newsletter hides its preview line,
+
+35
+00:01:25,678 --> 00:01:28,019
+which is normal, so it's only marked low.
+
+36
+00:01:28,019 --> 00:01:30,523
+False alarms are how tools like this get ignored.
+
+37
+00:01:30,920 --> 00:01:34,358
+It catches hidden text, not persuasive text you can see,
+
+38
+00:01:34,358 --> 00:01:36,615
+and a clean scan isn't proof of safety.
+
+39
+00:01:36,615 --> 00:01:38,947
+This test uses one small open model,
+
+40
+00:01:38,947 --> 00:01:41,114
+so your assistant may behave differently.
+
+41
+00:01:41,525 --> 00:01:44,085
+Undertext shows you what a message says to your AI,
+
+42
+00:01:44,085 --> 00:01:45,591
+before you hand it over.
+
+43
+00:01:46,009 --> 00:01:49,871
+This voice is synthetic, and the project was built with Claude Code.

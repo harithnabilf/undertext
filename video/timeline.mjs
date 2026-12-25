@@ -40,7 +40,7 @@ for (const { key, t } of lines) {
   const flush = () => { if (cue.length) cues.push(cue); cue = []; };
   for (const k of tokens(voice[key].text, voice[key].words)) {
     const w = { w: k.w, s: +(t + k.s).toFixed(3), e: +(t + k.e).toFixed(3), line: key };
-    if (cue.map((c) => c.w).join(' ').length + w.w.length > 58) flush();
+    if (cue.map((c) => c.w).join(' ').length + w.w.length > 72) flush();
     cue.push(w); words.push(w);
     if (/[.?!:]$/.test(w.w) || (/,$/.test(w.w) && cue.map((c) => c.w).join(' ').length > 30)) flush();
   }
@@ -51,13 +51,8 @@ const span = cues.map((c, i) => ({ s: Math.max(0, c[0].s - 0.05), e: Math.min(c.
 const stamp = (t, sep, d) => { const u = Math.round(t * 10 ** d); const f = 10 ** d, s = Math.floor(u / f); return [Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60].map((n) => String(n).padStart(2, '0')).join(':') + sep + String(u % f).padStart(d, '0'); };
 fs.writeFileSync('out/captions.json', JSON.stringify(words, null, 1));
 fs.writeFileSync('out/captions.srt', cues.map((c, i) => `${i + 1}\n${stamp(span[i].s, ',', 3)} --> ${stamp(span[i].e, ',', 3)}\n${c.map((w) => w.w).join(' ')}\n`).join('\n'));
-// Karaoke fill: grey until spoken, then ink. Red is kept for hidden text only.
-const ass = cues.map((c, i) => {
-  let at = span[i].s;
-  const body = c.map((w) => { const cs = Math.max(0, Math.round((w.s - at) * 100)); at += cs / 100; return `{\\k${cs}}{\\k0}${w.w} `; });
-  // each word turns to ink at its own start, so the wait goes on an empty syllable before it
-  return `Dialogue: 0,${stamp(span[i].s, '.', 2).slice(1)},${stamp(span[i].e, '.', 2).slice(1)},Cap,,0,0,0,,${body.join('').trim()}`;
-});
+// Plain ink, one phrase at a time. Red is kept for hidden text only.
+const ass = cues.map((c, i) => `Dialogue: 0,${stamp(span[i].s, '.', 2).slice(1)},${stamp(span[i].e, '.', 2).slice(1)},Cap,,0,0,0,,${c.map((w) => w.w).join(' ')}`);
 fs.writeFileSync('out/captions.ass', `[Script Info]
 ScriptType: v4.00+
 PlayResX: 1920

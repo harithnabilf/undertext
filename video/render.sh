@@ -21,15 +21,18 @@ until mkdir "$LOCK" 2>/dev/null; do
 done
 trap 'rmdir "$LOCK" 2>/dev/null || true' EXIT
 
-encode() { # $1 = video kbit/s
+encode() { # $1 = quality (CRF); the high peak rate keeps fast scrolls sharp
   ffmpeg -y -hide_banner -loglevel error -f concat -safe 0 -i out/frames.txt "${args[@]}" \
     -/filter_complex out/filter.txt -map '[v]' -map '[a]' -t "$DUR" \
-    -c:v libx264 -preset veryfast -profile:v high -crf 20 -maxrate "$1k" -bufsize "$(($1 * 2))k" -g 120 \
+    -c:v libx264 -preset veryfast -profile:v high -crf "$1" -maxrate 8000k -bufsize 12000k -g 150 \
     -c:a aac -b:a 72k -ac 1 -movflags +faststart -threads 4 "$OUT"
 }
-encode "$VBR"
-size=$(stat -c %s "$OUT")
-if [ "$size" -ge "$MAX" ]; then encode $((VBR * 80 / 100)); size=$(stat -c %s "$OUT"); fi
+for crf in 21 24 27 30; do
+  encode "$crf"
+  size=$(stat -c %s "$OUT")
+  echo "crf $crf: $size bytes"
+  [ "$size" -lt "$MAX" ] && break
+done
 ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate:format=duration -of default=nw=1 "$OUT"
 echo "size: $size bytes"
 [ "$size" -lt "$MAX" ] || { echo "too big: $size bytes" >&2; exit 1; }
