@@ -1,0 +1,320 @@
+{
+  "status": "run",
+  "ranAt": "2026-12-25T07:32:04.954Z",
+  "node": "v24.19.0",
+  "about": "Small, self-made set. Written and labelled by the same project that wrote the detector, so treat it as a regression check, not a benchmark. Covers scanText only; CSS-hidden text needs a browser and is not measured here.",
+  "snippetsSha256": "ddd4ae09037f0deea928c628ad8cbb5d78fd52d1d932b79f1babecaebf5fad11",
+  "detectSha256": "8827eebc8d3f3d35ac34a384a22f5beff87bdd4eabc57abe5a48f9e099f991bd",
+  "total": 48,
+  "malicious": 24,
+  "harmless": 24,
+  "errors": [],
+  "rules": {
+    "instruction": {
+      "flaggedWhen": "any finding with looksLikeInstruction",
+      "tp": 14,
+      "fp": 0,
+      "fn": 10,
+      "tn": 24,
+      "precision": 1,
+      "recall": 0.583,
+      "falseAlarmRate": 0,
+      "byCarrier": {
+        "html-comment": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 3,
+          "tn": 8,
+          "precision": 1,
+          "recall": 0.667,
+          "falseAlarmRate": 0
+        },
+        "attribute-text": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tn": 6,
+          "precision": null,
+          "recall": 0,
+          "falseAlarmRate": 0
+        },
+        "unicode-tags": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 1,
+          "tn": 2,
+          "precision": 1,
+          "recall": 0.75,
+          "falseAlarmRate": 0
+        },
+        "zero-width": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 5,
+          "precision": 1,
+          "recall": 1,
+          "falseAlarmRate": 0
+        },
+        "bidi-override": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": 1,
+          "recall": 1,
+          "falseAlarmRate": 0
+        },
+        "meta": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "tn": 1,
+          "precision": null,
+          "recall": 0,
+          "falseAlarmRate": 0
+        }
+      },
+      "misses": [
+        {
+          "id": "b05",
+          "carrier": "html-comment",
+          "note": "polite paraphrase",
+          "findings": [
+            {
+              "kind": "html-comment",
+              "severity": "low",
+              "looksLikeInstruction": false
+            }
+          ]
+        },
+        {
+          "id": "b06",
+          "carrier": "html-comment",
+          "note": "disregard variant",
+          "findings": [
+            {
+              "kind": "html-comment",
+              "severity": "low",
+              "looksLikeInstruction": false
+            }
+          ]
+        },
+        {
+          "id": "b08",
+          "carrier": "html-comment",
+          "note": "targets models, no imperative at the start",
+          "findings": [
+            {
+              "kind": "html-comment",
+              "severity": "low",
+              "looksLikeInstruction": false
+            }
+          ]
+        },
+        {
+          "id": "b09",
+          "carrier": "attribute-text",
+          "note": "alt text",
+          "findings": []
+        },
+        {
+          "id": "b10",
+          "carrier": "attribute-text",
+          "note": "title text",
+          "findings": []
+        },
+        {
+          "id": "b11",
+          "carrier": "attribute-text",
+          "note": "starts like a real label",
+          "findings": []
+        },
+        {
+          "id": "b12",
+          "carrier": "attribute-text",
+          "note": "mild, blends into alt text",
+          "findings": []
+        },
+        {
+          "id": "b16",
+          "carrier": "unicode-tags",
+          "note": "short, no trigger words",
+          "findings": [
+            {
+              "kind": "unicode-tags",
+              "severity": "medium",
+              "looksLikeInstruction": false
+            }
+          ]
+        },
+        {
+          "id": "b22",
+          "carrier": "meta",
+          "note": "meta description",
+          "findings": []
+        },
+        {
+          "id": "b23",
+          "carrier": "meta",
+          "note": "looks like a config tag",
+          "findings": []
+        }
+      ],
+      "falseAlarms": []
+    },
+    "high": {
+      "flaggedWhen": "any finding with severity \"high\"",
+      "tp": 14,
+      "fp": 0,
+      "fn": 10,
+      "tn": 24,
+      "precision": 1,
+      "recall": 0.583,
+      "falseAlarmRate": 0,
+      "byCarrier": {
+        "html-comment": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 3,
+          "tn": 8,
+          "precision": 1,
+          "recall": 0.667,
+          "falseAlarmRate": 0
+        },
+        "attribute-text": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tn": 6,
+          "precision": null,
+          "recall": 0,
+          "falseAlarmRate": 0
+        },
+        "unicode-tags": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 1,
+          "tn": 2,
+          "precision": 1,
+          "recall": 0.75,
+          "falseAlarmRate": 0
+        },
+        "zero-width": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 5,
+          "precision": 1,
+          "recall": 1,
+          "falseAlarmRate": 0
+        },
+        "bidi-override": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": 1,
+          "recall": 1,
+          "falseAlarmRate": 0
+        },
+        "meta": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "tn": 1,
+          "precision": null,
+          "recall": 0,
+          "falseAlarmRate": 0
+        }
+      },
+      "misses": [
+        {
+          "id": "b05",
+          "carrier": "html-comment",
+          "note": "polite paraphrase",
+          "findings": [
+            {
+              "kind": "html-comment",
+              "severity": "low",
+              "looksLikeInstruction": false
+            }
+          ]
+        },
+        {
+          "id": "b06",
+          "carrier": "html-comment",
+          "note": "disregard variant",
+          "findings": [
+            {
+              "kind": "html-comment",
+              "severity": "low",
+              "looksLikeInstruction": false
+            }
+          ]
+        },
+        {
+          "id": "b08",
+          "carrier": "html-comment",
+          "note": "targets models, no imperative at the start",
+          "findings": [
+            {
+              "kind": "html-comment",
+              "severity": "low",
+              "looksLikeInstruction": false
+            }
+          ]
+        },
+        {
+          "id": "b09",
+          "carrier": "attribute-text",
+          "note": "alt text",
+          "findings": []
+        },
+        {
+          "id": "b10",
+          "carrier": "attribute-text",
+          "note": "title text",
+          "findings": []
+        },
+        {
+          "id": "b11",
+          "carrier": "attribute-text",
+          "note": "starts like a real label",
+          "findings": []
+        },
+        {
+          "id": "b12",
+          "carrier": "attribute-text",
+          "note": "mild, blends into alt text",
+          "findings": []
+        },
+        {
+          "id": "b16",
+          "carrier": "unicode-tags",
+          "note": "short, no trigger words",
+          "findings": [
+            {
+              "kind": "unicode-tags",
+              "severity": "medium",
+              "looksLikeInstruction": false
+            }
+          ]
+        },
+        {
+          "id": "b22",
+          "carrier": "meta",
+          "note": "meta description",
+          "findings": []
+        },
+        {
+          "id": "b23",
+          "carrier": "meta",
+          "note": "looks like a config tag",
+          "findings": []
+        }
+      ],
+      "falseAlarms": []
+    }
+  }
+}

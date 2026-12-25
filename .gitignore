@@ -1,0 +1,13 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+*.log
+# Working notes with local paths
+SPEC.md
+STATUS.md
+# Large or regenerated video files
+video/out/
+*.mp4
+*.mov
+*.webm

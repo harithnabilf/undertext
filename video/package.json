@@ -1,0 +1,8 @@
+{
+  "name": "undertext-video",
+  "private": true,
+  "type": "module",
+  "description": "Demo video for Undertext: narration, screen capture and render",
+  "scripts": { "voice": "python tts.py", "capture": "node capture.mjs", "render": "bash render.sh" },
+  "dependencies": { "puppeteer-core": "^24.0.0" }
+}

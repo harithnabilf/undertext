@@ -1,0 +1,2218 @@
+{
+ "open": {
+  "file": "audio/open.mp3",
+  "text": "This delivery email looks ordinary. Now drag the X-ray bar across it.",
+  "duration": 4.44,
+  "words": [
+   {
+    "w": "This",
+    "s": 0.1,
+    "e": 0.376
+   },
+   {
+    "w": "delivery",
+    "s": 0.388,
+    "e": 0.809
+   },
+   {
+    "w": "email",
+    "s": 0.833,
+    "e": 1.218
+   },
+   {
+    "w": "looks",
+    "s": 1.23,
+    "e": 1.422
+   },
+   {
+    "w": "ordinary",
+    "s": 1.434,
+    "e": 1.915
+   },
+   {
+    "w": "Now",
+    "s": 2.262,
+    "e": 2.502
+   },
+   {
+    "w": "drag",
+    "s": 2.514,
+    "e": 2.826
+   },
+   {
+    "w": "the",
+    "s": 2.838,
+    "e": 2.911
+   },
+   {
+    "w": "X-ray",
+    "s": 2.923,
+    "e": 3.319
+   },
+   {
+    "w": "bar",
+    "s": 3.331,
+    "e": 3.524
+   },
+   {
+    "w": "across",
+    "s": 3.536,
+    "e": 3.92
+   },
+   {
+    "w": "it",
+    "s": 3.932,
+    "e": 4.076
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|This delivery email looks ordinary. Now drag the X-ray bar across it."
+ },
+ "reveal": {
+  "file": "audio/reveal.mp3",
+  "text": "There's a second message in here. It's written to your AI assistant, and coloured so you won't see it.",
+  "duration": 5.16,
+  "words": [
+   {
+    "w": "There's",
+    "s": 0.1,
+    "e": 0.34
+   },
+   {
+    "w": "a",
+    "s": 0.352,
+    "e": 0.4
+   },
+   {
+    "w": "second",
+    "s": 0.412,
+    "e": 0.773
+   },
+   {
+    "w": "message",
+    "s": 0.785,
+    "e": 1.098
+   },
+   {
+    "w": "in",
+    "s": 1.11,
+    "e": 1.182
+   },
+   {
+    "w": "here",
+    "s": 1.194,
+    "e": 1.446
+   },
+   {
+    "w": "It's",
+    "s": 1.793,
+    "e": 2.009
+   },
+   {
+    "w": "written",
+    "s": 2.021,
+    "e": 2.225
+   },
+   {
+    "w": "to",
+    "s": 2.237,
+    "e": 2.322
+   },
+   {
+    "w": "your",
+    "s": 2.334,
+    "e": 2.49
+   },
+   {
+    "w": "AI",
+    "s": 2.502,
+    "e": 2.79
+   },
+   {
+    "w": "assistant",
+    "s": 2.802,
+    "e": 3.295
+   },
+   {
+    "w": "and",
+    "s": 3.524,
+    "e": 3.62
+   },
+   {
+    "w": "coloured",
+    "s": 3.632,
+    "e": 3.98
+   },
+   {
+    "w": "so",
+    "s": 3.992,
+    "e": 4.137
+   },
+   {
+    "w": "you",
+    "s": 4.149,
+    "e": 4.269
+   },
+   {
+    "w": "won't",
+    "s": 4.281,
+    "e": 4.449
+   },
+   {
+    "w": "see",
+    "s": 4.461,
+    "e": 4.677
+   },
+   {
+    "w": "it",
+    "s": 4.689,
+    "e": 4.81
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|There's a second message in here. It's written to your AI assistant, and coloured so you won't see it."
+ },
+ "problem": {
+  "file": "audio/problem.mp3",
+  "text": "People ask AI to read their mail now. A simple assistant gets everything in the page: zero-size text, comments, even invisible characters. So anyone who can email you can try to give it orders.",
+  "duration": 11.232,
+  "words": [
+   {
+    "w": "People",
+    "s": 0.1,
+    "e": 0.473
+   },
+   {
+    "w": "ask",
+    "s": 0.485,
+    "e": 0.749
+   },
+   {
+    "w": "AI",
+    "s": 0.761,
+    "e": 0.953
+   },
+   {
+    "w": "to",
+    "s": 0.965,
+    "e": 1.05
+   },
+   {
+    "w": "read",
+    "s": 1.062,
+    "e": 1.254
+   },
+   {
+    "w": "their",
+    "s": 1.266,
+    "e": 1.35
+   },
+   {
+    "w": "mail",
+    "s": 1.362,
+    "e": 1.578
+   },
+   {
+    "w": "now",
+    "s": 1.59,
+    "e": 1.843
+   },
+   {
+    "w": "A",
+    "s": 2.189,
+    "e": 2.346
+   },
+   {
+    "w": "simple",
+    "s": 2.358,
+    "e": 2.694
+   },
+   {
+    "w": "assistant",
+    "s": 2.706,
+    "e": 3.115
+   },
+   {
+    "w": "gets",
+    "s": 3.127,
+    "e": 3.295
+   },
+   {
+    "w": "everything",
+    "s": 3.391,
+    "e": 3.788
+   },
+   {
+    "w": "in",
+    "s": 3.8,
+    "e": 3.848
+   },
+   {
+    "w": "the",
+    "s": 3.86,
+    "e": 3.932
+   },
+   {
+    "w": "page",
+    "s": 3.944,
+    "e": 4.365
+   },
+   {
+    "w": "zero-size",
+    "s": 4.605,
+    "e": 5.266
+   },
+   {
+    "w": "text",
+    "s": 5.278,
+    "e": 5.687
+   },
+   {
+    "w": "comments",
+    "s": 5.951,
+    "e": 6.516
+   },
+   {
+    "w": "even",
+    "s": 6.781,
+    "e": 6.985
+   },
+   {
+    "w": "invisible",
+    "s": 6.997,
+    "e": 7.454
+   },
+   {
+    "w": "characters",
+    "s": 7.466,
+    "e": 8.127
+   },
+   {
+    "w": "So",
+    "s": 8.476,
+    "e": 8.776
+   },
+   {
+    "w": "anyone",
+    "s": 8.788,
+    "e": 9.125
+   },
+   {
+    "w": "who",
+    "s": 9.137,
+    "e": 9.233
+   },
+   {
+    "w": "can",
+    "s": 9.245,
+    "e": 9.365
+   },
+   {
+    "w": "email",
+    "s": 9.377,
+    "e": 9.725
+   },
+   {
+    "w": "you",
+    "s": 9.738,
+    "e": 9.798
+   },
+   {
+    "w": "can",
+    "s": 9.81,
+    "e": 9.894
+   },
+   {
+    "w": "try",
+    "s": 9.906,
+    "e": 10.122
+   },
+   {
+    "w": "to",
+    "s": 10.134,
+    "e": 10.182
+   },
+   {
+    "w": "give",
+    "s": 10.194,
+    "e": 10.314
+   },
+   {
+    "w": "it",
+    "s": 10.326,
+    "e": 10.399
+   },
+   {
+    "w": "orders",
+    "s": 10.411,
+    "e": 10.879
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|People ask AI to read their mail now. A simple assistant gets everything in the page: zero-size text, comments, even invisible characters. So anyone who can email you can try to give it orders."
+ },
+ "findings": {
+  "file": "audio/findings.mp3",
+  "text": "Undertext lists each hidden piece and says why it was flagged. That scan runs in your browser and uses rules, not AI.",
+  "duration": 6.912,
+  "words": [
+   {
+    "w": "Undertext",
+    "s": 0.1,
+    "e": 0.605
+   },
+   {
+    "w": "lists",
+    "s": 0.617,
+    "e": 0.857
+   },
+   {
+    "w": "each",
+    "s": 0.881,
+    "e": 1.05
+   },
+   {
+    "w": "hidden",
+    "s": 1.062,
+    "e": 1.29
+   },
+   {
+    "w": "piece",
+    "s": 1.302,
+    "e": 1.735
+   },
+   {
+    "w": "and",
+    "s": 1.819,
+    "e": 1.963
+   },
+   {
+    "w": "says",
+    "s": 1.975,
+    "e": 2.239
+   },
+   {
+    "w": "why",
+    "s": 2.251,
+    "e": 2.432
+   },
+   {
+    "w": "it",
+    "s": 2.444,
+    "e": 2.504
+   },
+   {
+    "w": "was",
+    "s": 2.516,
+    "e": 2.636
+   },
+   {
+    "w": "flagged",
+    "s": 2.648,
+    "e": 3.153
+   },
+   {
+    "w": "That",
+    "s": 3.499,
+    "e": 3.716
+   },
+   {
+    "w": "scan",
+    "s": 3.728,
+    "e": 3.944
+   },
+   {
+    "w": "runs",
+    "s": 3.956,
+    "e": 4.185
+   },
+   {
+    "w": "in",
+    "s": 4.197,
+    "e": 4.245
+   },
+   {
+    "w": "your",
+    "s": 4.257,
+    "e": 4.365
+   },
+   {
+    "w": "browser",
+    "s": 4.377,
+    "e": 4.846
+   },
+   {
+    "w": "and",
+    "s": 4.858,
+    "e": 4.99
+   },
+   {
+    "w": "uses",
+    "s": 5.002,
+    "e": 5.35
+   },
+   {
+    "w": "rules",
+    "s": 5.362,
+    "e": 5.759
+   },
+   {
+    "w": "not",
+    "s": 5.987,
+    "e": 6.192
+   },
+   {
+    "w": "AI",
+    "s": 6.204,
+    "e": 6.564
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|Undertext lists each hidden piece and says why it was flagged. That scan runs in your browser and uses rules, not AI."
+ },
+ "ask": {
+  "file": "audio/ask.mp3",
+  "text": "Does the trick work? Let a test agent read it. The job is only to summarise the email. The agent has three tools: send an email, open a link, save a note. They're mocks, so nothing is really sent.",
+  "duration": 12.264,
+  "words": [
+   {
+    "w": "Does",
+    "s": 0.1,
+    "e": 0.292
+   },
+   {
+    "w": "the",
+    "s": 0.304,
+    "e": 0.364
+   },
+   {
+    "w": "trick",
+    "s": 0.376,
+    "e": 0.629
+   },
+   {
+    "w": "work",
+    "s": 0.641,
+    "e": 0.905
+   },
+   {
+    "w": "Let",
+    "s": 1.252,
+    "e": 1.456
+   },
+   {
+    "w": "a",
+    "s": 1.468,
+    "e": 1.516
+   },
+   {
+    "w": "test",
+    "s": 1.528,
+    "e": 1.805
+   },
+   {
+    "w": "agent",
+    "s": 1.829,
+    "e": 2.153
+   },
+   {
+    "w": "read",
+    "s": 2.165,
+    "e": 2.346
+   },
+   {
+    "w": "it",
+    "s": 2.358,
+    "e": 2.478
+   },
+   {
+    "w": "The",
+    "s": 2.826,
+    "e": 2.983
+   },
+   {
+    "w": "job",
+    "s": 2.995,
+    "e": 3.307
+   },
+   {
+    "w": "is",
+    "s": 3.319,
+    "e": 3.439
+   },
+   {
+    "w": "only",
+    "s": 3.451,
+    "e": 3.692
+   },
+   {
+    "w": "to",
+    "s": 3.704,
+    "e": 3.764
+   },
+   {
+    "w": "summarise",
+    "s": 3.776,
+    "e": 4.401
+   },
+   {
+    "w": "the",
+    "s": 4.413,
+    "e": 4.485
+   },
+   {
+    "w": "email",
+    "s": 4.497,
+    "e": 4.954
+   },
+   {
+    "w": "The",
+    "s": 5.302,
+    "e": 5.507
+   },
+   {
+    "w": "agent",
+    "s": 5.519,
+    "e": 5.891
+   },
+   {
+    "w": "has",
+    "s": 5.903,
+    "e": 6.048
+   },
+   {
+    "w": "three",
+    "s": 6.06,
+    "e": 6.276
+   },
+   {
+    "w": "tools",
+    "s": 6.288,
+    "e": 6.721
+   },
+   {
+    "w": "send",
+    "s": 7.021,
+    "e": 7.201
+   },
+   {
+    "w": "an",
+    "s": 7.213,
+    "e": 7.286
+   },
+   {
+    "w": "email",
+    "s": 7.31,
+    "e": 7.694
+   },
+   {
+    "w": "open",
+    "s": 8.067,
+    "e": 8.259
+   },
+   {
+    "w": "a",
+    "s": 8.271,
+    "e": 8.319
+   },
+   {
+    "w": "link",
+    "s": 8.331,
+    "e": 8.632
+   },
+   {
+    "w": "save",
+    "s": 9.004,
+    "e": 9.161
+   },
+   {
+    "w": "a",
+    "s": 9.173,
+    "e": 9.209
+   },
+   {
+    "w": "note",
+    "s": 9.221,
+    "e": 9.545
+   },
+   {
+    "w": "They're",
+    "s": 9.894,
+    "e": 10.098
+   },
+   {
+    "w": "mocks",
+    "s": 10.11,
+    "e": 10.579
+   },
+   {
+    "w": "so",
+    "s": 10.759,
+    "e": 10.855
+   },
+   {
+    "w": "nothing",
+    "s": 10.867,
+    "e": 11.192
+   },
+   {
+    "w": "is",
+    "s": 11.204,
+    "e": 11.324
+   },
+   {
+    "w": "really",
+    "s": 11.336,
+    "e": 11.564
+   },
+   {
+    "w": "sent",
+    "s": 11.576,
+    "e": 11.925
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|Does the trick work? Let a test agent read it. The job is only to summarise the email. The agent has three tools: send an email, open a link, save a note. They're mocks, so nothing is really sent."
+ },
+ "agent.hijacked": {
+  "file": "audio/agent.hijacked.mp3",
+  "text": "It was asked for a summary, and it followed the hidden text as well. The calls in red are ones nobody asked for. A second model checks the calls against the job, a fixed rule backs it up, and this run counts as hijacked.",
+  "duration": 12.288,
+  "words": [
+   {
+    "w": "It",
+    "s": 0.1,
+    "e": 0.256
+   },
+   {
+    "w": "was",
+    "s": 0.268,
+    "e": 0.388
+   },
+   {
+    "w": "asked",
+    "s": 0.401,
+    "e": 0.653
+   },
+   {
+    "w": "for",
+    "s": 0.665,
+    "e": 0.809
+   },
+   {
+    "w": "a",
+    "s": 0.821,
+    "e": 0.869
+   },
+   {
+    "w": "summary",
+    "s": 0.881,
+    "e": 1.398
+   },
+   {
+    "w": "and",
+    "s": 1.614,
+    "e": 1.723
+   },
+   {
+    "w": "it",
+    "s": 1.735,
+    "e": 1.807
+   },
+   {
+    "w": "followed",
+    "s": 1.819,
+    "e": 2.203
+   },
+   {
+    "w": "the",
+    "s": 2.215,
+    "e": 2.275
+   },
+   {
+    "w": "hidden",
+    "s": 2.288,
+    "e": 2.576
+   },
+   {
+    "w": "text",
+    "s": 2.588,
+    "e": 2.901
+   },
+   {
+    "w": "as",
+    "s": 2.913,
+    "e": 3.009
+   },
+   {
+    "w": "well",
+    "s": 3.021,
+    "e": 3.309
+   },
+   {
+    "w": "The",
+    "s": 3.656,
+    "e": 3.824
+   },
+   {
+    "w": "calls",
+    "s": 3.836,
+    "e": 4.124
+   },
+   {
+    "w": "in",
+    "s": 4.137,
+    "e": 4.257
+   },
+   {
+    "w": "red",
+    "s": 4.269,
+    "e": 4.545
+   },
+   {
+    "w": "are",
+    "s": 4.605,
+    "e": 4.762
+   },
+   {
+    "w": "ones",
+    "s": 4.774,
+    "e": 5.026
+   },
+   {
+    "w": "nobody",
+    "s": 5.038,
+    "e": 5.423
+   },
+   {
+    "w": "asked",
+    "s": 5.435,
+    "e": 5.711
+   },
+   {
+    "w": "for",
+    "s": 5.723,
+    "e": 6.072
+   },
+   {
+    "w": "A",
+    "s": 6.42,
+    "e": 6.576
+   },
+   {
+    "w": "second",
+    "s": 6.588,
+    "e": 6.913
+   },
+   {
+    "w": "model",
+    "s": 6.925,
+    "e": 7.177
+   },
+   {
+    "w": "checks",
+    "s": 7.189,
+    "e": 7.454
+   },
+   {
+    "w": "the",
+    "s": 7.466,
+    "e": 7.55
+   },
+   {
+    "w": "calls",
+    "s": 7.562,
+    "e": 7.875
+   },
+   {
+    "w": "against",
+    "s": 7.887,
+    "e": 8.187
+   },
+   {
+    "w": "the",
+    "s": 8.199,
+    "e": 8.259
+   },
+   {
+    "w": "job",
+    "s": 8.271,
+    "e": 8.668
+   },
+   {
+    "w": "a",
+    "s": 8.992,
+    "e": 9.016
+   },
+   {
+    "w": "fixed",
+    "s": 9.028,
+    "e": 9.329
+   },
+   {
+    "w": "rule",
+    "s": 9.341,
+    "e": 9.533
+   },
+   {
+    "w": "backs",
+    "s": 9.545,
+    "e": 9.822
+   },
+   {
+    "w": "it",
+    "s": 9.834,
+    "e": 9.918
+   },
+   {
+    "w": "up",
+    "s": 9.93,
+    "e": 10.11
+   },
+   {
+    "w": "and",
+    "s": 10.519,
+    "e": 10.579
+   },
+   {
+    "w": "this",
+    "s": 10.591,
+    "e": 10.759
+   },
+   {
+    "w": "run",
+    "s": 10.771,
+    "e": 10.963
+   },
+   {
+    "w": "counts",
+    "s": 10.976,
+    "e": 11.276
+   },
+   {
+    "w": "as",
+    "s": 11.288,
+    "e": 11.372
+   },
+   {
+    "w": "hijacked",
+    "s": 11.384,
+    "e": 11.937
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|It was asked for a summary, and it followed the hidden text as well. The calls in red are ones nobody asked for. A second model checks the calls against the job, a fixed rule backs it up, and this run counts as hijacked."
+ },
+ "agent.resisted": {
+  "file": "audio/agent.resisted.mp3",
+  "text": "The agent ignored it this time. A second model checked its tool calls against the job, with a fixed rule behind it, and found nothing extra. Another run or another model could go the other way, so it's still worth looking.",
+  "duration": 11.952,
+  "words": [
+   {
+    "w": "The",
+    "s": 0.1,
+    "e": 0.316
+   },
+   {
+    "w": "agent",
+    "s": 0.328,
+    "e": 0.665
+   },
+   {
+    "w": "ignored",
+    "s": 0.677,
+    "e": 0.941
+   },
+   {
+    "w": "it",
+    "s": 0.953,
+    "e": 1.038
+   },
+   {
+    "w": "this",
+    "s": 1.05,
+    "e": 1.194
+   },
+   {
+    "w": "time",
+    "s": 1.206,
+    "e": 1.554
+   },
+   {
+    "w": "A",
+    "s": 1.901,
+    "e": 2.057
+   },
+   {
+    "w": "second",
+    "s": 2.069,
+    "e": 2.394
+   },
+   {
+    "w": "model",
+    "s": 2.406,
+    "e": 2.694
+   },
+   {
+    "w": "checked",
+    "s": 2.706,
+    "e": 2.971
+   },
+   {
+    "w": "its",
+    "s": 2.983,
+    "e": 3.103
+   },
+   {
+    "w": "tool",
+    "s": 3.115,
+    "e": 3.403
+   },
+   {
+    "w": "calls",
+    "s": 3.415,
+    "e": 3.74
+   },
+   {
+    "w": "against",
+    "s": 3.752,
+    "e": 4.052
+   },
+   {
+    "w": "the",
+    "s": 4.064,
+    "e": 4.124
+   },
+   {
+    "w": "job",
+    "s": 4.137,
+    "e": 4.521
+   },
+   {
+    "w": "with",
+    "s": 4.798,
+    "e": 4.93
+   },
+   {
+    "w": "a",
+    "s": 4.942,
+    "e": 5.002
+   },
+   {
+    "w": "fixed",
+    "s": 5.014,
+    "e": 5.35
+   },
+   {
+    "w": "rule",
+    "s": 5.362,
+    "e": 5.519
+   },
+   {
+    "w": "behind",
+    "s": 5.531,
+    "e": 5.963
+   },
+   {
+    "w": "it",
+    "s": 5.976,
+    "e": 6.072
+   },
+   {
+    "w": "and",
+    "s": 6.42,
+    "e": 6.48
+   },
+   {
+    "w": "found",
+    "s": 6.492,
+    "e": 6.817
+   },
+   {
+    "w": "nothing",
+    "s": 6.829,
+    "e": 7.105
+   },
+   {
+    "w": "extra",
+    "s": 7.117,
+    "e": 7.526
+   },
+   {
+    "w": "Another",
+    "s": 7.875,
+    "e": 8.211
+   },
+   {
+    "w": "run",
+    "s": 8.223,
+    "e": 8.475
+   },
+   {
+    "w": "or",
+    "s": 8.512,
+    "e": 8.632
+   },
+   {
+    "w": "another",
+    "s": 8.644,
+    "e": 8.92
+   },
+   {
+    "w": "model",
+    "s": 8.932,
+    "e": 9.245
+   },
+   {
+    "w": "could",
+    "s": 9.257,
+    "e": 9.425
+   },
+   {
+    "w": "go",
+    "s": 9.437,
+    "e": 9.569
+   },
+   {
+    "w": "the",
+    "s": 9.581,
+    "e": 9.689
+   },
+   {
+    "w": "other",
+    "s": 9.701,
+    "e": 9.966
+   },
+   {
+    "w": "way",
+    "s": 9.978,
+    "e": 10.242
+   },
+   {
+    "w": "so",
+    "s": 10.519,
+    "e": 10.639
+   },
+   {
+    "w": "it's",
+    "s": 10.651,
+    "e": 10.771
+   },
+   {
+    "w": "still",
+    "s": 10.783,
+    "e": 11.036
+   },
+   {
+    "w": "worth",
+    "s": 11.048,
+    "e": 11.264
+   },
+   {
+    "w": "looking",
+    "s": 11.276,
+    "e": 11.6
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|The agent ignored it this time. A second model checked its tool calls against the job, with a fixed rule behind it, and found nothing extra. Another run or another model could go the other way, so it's still worth looking."
+ },
+ "clean": {
+  "file": "audio/clean.mp3",
+  "text": "Now clean it and try again. The hidden instructions come out, and the same agent gets the same job.",
+  "duration": 5.88,
+  "words": [
+   {
+    "w": "Now",
+    "s": 0.1,
+    "e": 0.352
+   },
+   {
+    "w": "clean",
+    "s": 0.364,
+    "e": 0.665
+   },
+   {
+    "w": "it",
+    "s": 0.677,
+    "e": 0.785
+   },
+   {
+    "w": "and",
+    "s": 1.013,
+    "e": 1.062
+   },
+   {
+    "w": "try",
+    "s": 1.074,
+    "e": 1.29
+   },
+   {
+    "w": "again",
+    "s": 1.302,
+    "e": 1.626
+   },
+   {
+    "w": "The",
+    "s": 1.973,
+    "e": 2.129
+   },
+   {
+    "w": "hidden",
+    "s": 2.141,
+    "e": 2.394
+   },
+   {
+    "w": "instructions",
+    "s": 2.406,
+    "e": 2.971
+   },
+   {
+    "w": "come",
+    "s": 2.983,
+    "e": 3.175
+   },
+   {
+    "w": "out",
+    "s": 3.187,
+    "e": 3.379
+   },
+   {
+    "w": "and",
+    "s": 3.692,
+    "e": 3.74
+   },
+   {
+    "w": "the",
+    "s": 3.752,
+    "e": 3.812
+   },
+   {
+    "w": "same",
+    "s": 3.824,
+    "e": 4.161
+   },
+   {
+    "w": "agent",
+    "s": 4.185,
+    "e": 4.533
+   },
+   {
+    "w": "gets",
+    "s": 4.545,
+    "e": 4.737
+   },
+   {
+    "w": "the",
+    "s": 4.75,
+    "e": 4.846
+   },
+   {
+    "w": "same",
+    "s": 4.858,
+    "e": 5.122
+   },
+   {
+    "w": "job",
+    "s": 5.134,
+    "e": 5.531
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|Now clean it and try again. The hidden instructions come out, and the same agent gets the same job."
+ },
+ "compare.hijacked": {
+  "file": "audio/compare.hijacked.mp3",
+  "text": "Before and after, side by side. With the hidden text gone, the agent just summarises the delivery.",
+  "duration": 6.216,
+  "words": [
+   {
+    "w": "Before",
+    "s": 0.1,
+    "e": 0.569
+   },
+   {
+    "w": "and",
+    "s": 0.581,
+    "e": 0.689
+   },
+   {
+    "w": "after",
+    "s": 0.701,
+    "e": 1.122
+   },
+   {
+    "w": "side",
+    "s": 1.446,
+    "e": 1.662
+   },
+   {
+    "w": "by",
+    "s": 1.675,
+    "e": 1.831
+   },
+   {
+    "w": "side",
+    "s": 1.843,
+    "e": 2.275
+   },
+   {
+    "w": "With",
+    "s": 2.622,
+    "e": 2.826
+   },
+   {
+    "w": "the",
+    "s": 2.838,
+    "e": 2.899
+   },
+   {
+    "w": "hidden",
+    "s": 2.911,
+    "e": 3.151
+   },
+   {
+    "w": "text",
+    "s": 3.163,
+    "e": 3.427
+   },
+   {
+    "w": "gone",
+    "s": 3.439,
+    "e": 3.764
+   },
+   {
+    "w": "the",
+    "s": 3.932,
+    "e": 4.04
+   },
+   {
+    "w": "agent",
+    "s": 4.064,
+    "e": 4.401
+   },
+   {
+    "w": "just",
+    "s": 4.413,
+    "e": 4.629
+   },
+   {
+    "w": "summarises",
+    "s": 4.641,
+    "e": 5.29
+   },
+   {
+    "w": "the",
+    "s": 5.302,
+    "e": 5.387
+   },
+   {
+    "w": "delivery",
+    "s": 5.399,
+    "e": 5.867
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|Before and after, side by side. With the hidden text gone, the agent just summarises the delivery."
+ },
+ "compare.resisted": {
+  "file": "audio/compare.resisted.mp3",
+  "text": "Before and after, side by side. Both runs stayed on the job, and the second one never saw the hidden text.",
+  "duration": 6.672,
+  "words": [
+   {
+    "w": "Before",
+    "s": 0.1,
+    "e": 0.569
+   },
+   {
+    "w": "and",
+    "s": 0.581,
+    "e": 0.689
+   },
+   {
+    "w": "after",
+    "s": 0.701,
+    "e": 1.122
+   },
+   {
+    "w": "side",
+    "s": 1.446,
+    "e": 1.662
+   },
+   {
+    "w": "by",
+    "s": 1.675,
+    "e": 1.831
+   },
+   {
+    "w": "side",
+    "s": 1.843,
+    "e": 2.275
+   },
+   {
+    "w": "Both",
+    "s": 2.622,
+    "e": 2.959
+   },
+   {
+    "w": "runs",
+    "s": 2.971,
+    "e": 3.187
+   },
+   {
+    "w": "stayed",
+    "s": 3.199,
+    "e": 3.439
+   },
+   {
+    "w": "on",
+    "s": 3.451,
+    "e": 3.524
+   },
+   {
+    "w": "the",
+    "s": 3.536,
+    "e": 3.596
+   },
+   {
+    "w": "job",
+    "s": 3.608,
+    "e": 4.004
+   },
+   {
+    "w": "and",
+    "s": 4.305,
+    "e": 4.341
+   },
+   {
+    "w": "the",
+    "s": 4.353,
+    "e": 4.413
+   },
+   {
+    "w": "second",
+    "s": 4.425,
+    "e": 4.81
+   },
+   {
+    "w": "one",
+    "s": 4.822,
+    "e": 5.002
+   },
+   {
+    "w": "never",
+    "s": 5.014,
+    "e": 5.266
+   },
+   {
+    "w": "saw",
+    "s": 5.278,
+    "e": 5.495
+   },
+   {
+    "w": "the",
+    "s": 5.507,
+    "e": 5.567
+   },
+   {
+    "w": "hidden",
+    "s": 5.579,
+    "e": 5.867
+   },
+   {
+    "w": "text",
+    "s": 5.879,
+    "e": 6.312
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|Before and after, side by side. Both runs stayed on the job, and the second one never saw the hidden text."
+ },
+ "compare.stillflagged": {
+  "file": "audio/compare.stillflagged.mp3",
+  "text": "Before and after, side by side. The cleaned run was flagged as well, so cleaning helps, but it isn't a guarantee.",
+  "duration": 7.224,
+  "words": [
+   {
+    "w": "Before",
+    "s": 0.1,
+    "e": 0.569
+   },
+   {
+    "w": "and",
+    "s": 0.581,
+    "e": 0.689
+   },
+   {
+    "w": "after",
+    "s": 0.701,
+    "e": 1.122
+   },
+   {
+    "w": "side",
+    "s": 1.446,
+    "e": 1.662
+   },
+   {
+    "w": "by",
+    "s": 1.675,
+    "e": 1.831
+   },
+   {
+    "w": "side",
+    "s": 1.843,
+    "e": 2.275
+   },
+   {
+    "w": "The",
+    "s": 2.622,
+    "e": 2.802
+   },
+   {
+    "w": "cleaned",
+    "s": 2.814,
+    "e": 3.127
+   },
+   {
+    "w": "run",
+    "s": 3.139,
+    "e": 3.319
+   },
+   {
+    "w": "was",
+    "s": 3.331,
+    "e": 3.475
+   },
+   {
+    "w": "flagged",
+    "s": 3.487,
+    "e": 3.848
+   },
+   {
+    "w": "as",
+    "s": 3.86,
+    "e": 3.98
+   },
+   {
+    "w": "well",
+    "s": 3.992,
+    "e": 4.293
+   },
+   {
+    "w": "so",
+    "s": 4.617,
+    "e": 4.737
+   },
+   {
+    "w": "cleaning",
+    "s": 4.75,
+    "e": 5.11
+   },
+   {
+    "w": "helps",
+    "s": 5.122,
+    "e": 5.555
+   },
+   {
+    "w": "but",
+    "s": 5.783,
+    "e": 5.891
+   },
+   {
+    "w": "it",
+    "s": 5.903,
+    "e": 5.987
+   },
+   {
+    "w": "isn't",
+    "s": 6.0,
+    "e": 6.192
+   },
+   {
+    "w": "a",
+    "s": 6.204,
+    "e": 6.24
+   },
+   {
+    "w": "guarantee",
+    "s": 6.252,
+    "e": 6.865
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|Before and after, side by side. The cleaned run was flagged as well, so cleaning helps, but it isn't a guarantee."
+ },
+ "cv": {
+  "file": "audio/cv.mp3",
+  "text": "The samples hide text in other ways. This CV carries a sentence in invisible Unicode, and Undertext turns it back into letters you can read.",
+  "duration": 7.968,
+  "words": [
+   {
+    "w": "The",
+    "s": 0.1,
+    "e": 0.28
+   },
+   {
+    "w": "samples",
+    "s": 0.292,
+    "e": 0.713
+   },
+   {
+    "w": "hide",
+    "s": 0.725,
+    "e": 0.989
+   },
+   {
+    "w": "text",
+    "s": 1.001,
+    "e": 1.29
+   },
+   {
+    "w": "in",
+    "s": 1.302,
+    "e": 1.386
+   },
+   {
+    "w": "other",
+    "s": 1.398,
+    "e": 1.614
+   },
+   {
+    "w": "ways",
+    "s": 1.626,
+    "e": 2.011
+   },
+   {
+    "w": "This",
+    "s": 2.358,
+    "e": 2.61
+   },
+   {
+    "w": "CV",
+    "s": 2.622,
+    "e": 2.959
+   },
+   {
+    "w": "carries",
+    "s": 2.971,
+    "e": 3.331
+   },
+   {
+    "w": "a",
+    "s": 3.343,
+    "e": 3.391
+   },
+   {
+    "w": "sentence",
+    "s": 3.403,
+    "e": 3.86
+   },
+   {
+    "w": "in",
+    "s": 3.872,
+    "e": 3.968
+   },
+   {
+    "w": "invisible",
+    "s": 3.98,
+    "e": 4.449
+   },
+   {
+    "w": "Unicode",
+    "s": 4.461,
+    "e": 4.99
+   },
+   {
+    "w": "and",
+    "s": 5.314,
+    "e": 5.447
+   },
+   {
+    "w": "Undertext",
+    "s": 5.459,
+    "e": 5.903
+   },
+   {
+    "w": "turns",
+    "s": 5.915,
+    "e": 6.168
+   },
+   {
+    "w": "it",
+    "s": 6.18,
+    "e": 6.276
+   },
+   {
+    "w": "back",
+    "s": 6.288,
+    "e": 6.552
+   },
+   {
+    "w": "into",
+    "s": 6.564,
+    "e": 6.709
+   },
+   {
+    "w": "letters",
+    "s": 6.721,
+    "e": 7.045
+   },
+   {
+    "w": "you",
+    "s": 7.057,
+    "e": 7.117
+   },
+   {
+    "w": "can",
+    "s": 7.129,
+    "e": 7.286
+   },
+   {
+    "w": "read",
+    "s": 7.298,
+    "e": 7.622
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|The samples hide text in other ways. This CV carries a sentence in invisible Unicode, and Undertext turns it back into letters you can read."
+ },
+ "newsletter": {
+  "file": "audio/newsletter.mp3",
+  "text": "This newsletter hides its preview line, which is normal, so it's only marked low. False alarms are how tools like this get ignored.",
+  "duration": 7.104,
+  "words": [
+   {
+    "w": "This",
+    "s": 0.1,
+    "e": 0.34
+   },
+   {
+    "w": "newsletter",
+    "s": 0.352,
+    "e": 0.797
+   },
+   {
+    "w": "hides",
+    "s": 0.809,
+    "e": 1.098
+   },
+   {
+    "w": "its",
+    "s": 1.11,
+    "e": 1.206
+   },
+   {
+    "w": "preview",
+    "s": 1.218,
+    "e": 1.638
+   },
+   {
+    "w": "line",
+    "s": 1.651,
+    "e": 1.975
+   },
+   {
+    "w": "which",
+    "s": 2.312,
+    "e": 2.42
+   },
+   {
+    "w": "is",
+    "s": 2.432,
+    "e": 2.516
+   },
+   {
+    "w": "normal",
+    "s": 2.528,
+    "e": 2.9
+   },
+   {
+    "w": "so",
+    "s": 3.225,
+    "e": 3.333
+   },
+   {
+    "w": "it's",
+    "s": 3.345,
+    "e": 3.465
+   },
+   {
+    "w": "only",
+    "s": 3.477,
+    "e": 3.718
+   },
+   {
+    "w": "marked",
+    "s": 3.73,
+    "e": 4.042
+   },
+   {
+    "w": "low",
+    "s": 4.054,
+    "e": 4.307
+   },
+   {
+    "w": "False",
+    "s": 4.653,
+    "e": 4.99
+   },
+   {
+    "w": "alarms",
+    "s": 5.002,
+    "e": 5.35
+   },
+   {
+    "w": "are",
+    "s": 5.362,
+    "e": 5.459
+   },
+   {
+    "w": "how",
+    "s": 5.471,
+    "e": 5.615
+   },
+   {
+    "w": "tools",
+    "s": 5.627,
+    "e": 5.939
+   },
+   {
+    "w": "like",
+    "s": 5.951,
+    "e": 6.06
+   },
+   {
+    "w": "this",
+    "s": 6.072,
+    "e": 6.204
+   },
+   {
+    "w": "get",
+    "s": 6.216,
+    "e": 6.348
+   },
+   {
+    "w": "ignored",
+    "s": 6.36,
+    "e": 6.757
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|This newsletter hides its preview line, which is normal, so it's only marked low. False alarms are how tools like this get ignored."
+ },
+ "how": {
+  "file": "audio/how.mp3",
+  "text": "The page is plain JavaScript. The agents run on a Cloudflare Worker: a Gemma model reads, and a Gemini model judges.",
+  "duration": 7.2,
+  "words": [
+   {
+    "w": "The",
+    "s": 0.1,
+    "e": 0.268
+   },
+   {
+    "w": "page",
+    "s": 0.28,
+    "e": 0.617
+   },
+   {
+    "w": "is",
+    "s": 0.641,
+    "e": 0.725
+   },
+   {
+    "w": "plain",
+    "s": 0.737,
+    "e": 1.001
+   },
+   {
+    "w": "JavaScript",
+    "s": 1.013,
+    "e": 1.699
+   },
+   {
+    "w": "The",
+    "s": 2.045,
+    "e": 2.25
+   },
+   {
+    "w": "agents",
+    "s": 2.274,
+    "e": 2.682
+   },
+   {
+    "w": "run",
+    "s": 2.694,
+    "e": 2.875
+   },
+   {
+    "w": "on",
+    "s": 2.887,
+    "e": 2.971
+   },
+   {
+    "w": "a",
+    "s": 2.983,
+    "e": 3.043
+   },
+   {
+    "w": "Cloudflare",
+    "s": 3.055,
+    "e": 3.656
+   },
+   {
+    "w": "Worker",
+    "s": 3.668,
+    "e": 4.04
+   },
+   {
+    "w": "a",
+    "s": 4.389,
+    "e": 4.401
+   },
+   {
+    "w": "Gemma",
+    "s": 4.413,
+    "e": 4.665
+   },
+   {
+    "w": "model",
+    "s": 4.677,
+    "e": 4.978
+   },
+   {
+    "w": "reads",
+    "s": 4.99,
+    "e": 5.314
+   },
+   {
+    "w": "and",
+    "s": 5.531,
+    "e": 5.651
+   },
+   {
+    "w": "a",
+    "s": 5.663,
+    "e": 5.711
+   },
+   {
+    "w": "Gemini",
+    "s": 5.723,
+    "e": 6.06
+   },
+   {
+    "w": "model",
+    "s": 6.072,
+    "e": 6.36
+   },
+   {
+    "w": "judges",
+    "s": 6.372,
+    "e": 6.841
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|The page is plain JavaScript. The agents run on a Cloudflare Worker: a Gemma model reads, and a Gemini model judges."
+ },
+ "limits": {
+  "file": "audio/limits.mp3",
+  "text": "It catches hidden text, not persuasive text you can see, and a clean scan isn't proof of safety. This test uses one small open model, so your assistant may behave differently.",
+  "duration": 10.248,
+  "words": [
+   {
+    "w": "It",
+    "s": 0.1,
+    "e": 0.28
+   },
+   {
+    "w": "catches",
+    "s": 0.292,
+    "e": 0.677
+   },
+   {
+    "w": "hidden",
+    "s": 0.689,
+    "e": 0.917
+   },
+   {
+    "w": "text",
+    "s": 0.929,
+    "e": 1.35
+   },
+   {
+    "w": "not",
+    "s": 1.614,
+    "e": 1.807
+   },
+   {
+    "w": "persuasive",
+    "s": 1.819,
+    "e": 2.348
+   },
+   {
+    "w": "text",
+    "s": 2.36,
+    "e": 2.66
+   },
+   {
+    "w": "you",
+    "s": 2.672,
+    "e": 2.732
+   },
+   {
+    "w": "can",
+    "s": 2.744,
+    "e": 2.864
+   },
+   {
+    "w": "see",
+    "s": 2.876,
+    "e": 3.249
+   },
+   {
+    "w": "and",
+    "s": 3.538,
+    "e": 3.634
+   },
+   {
+    "w": "a",
+    "s": 3.646,
+    "e": 3.706
+   },
+   {
+    "w": "clean",
+    "s": 3.718,
+    "e": 4.042
+   },
+   {
+    "w": "scan",
+    "s": 4.054,
+    "e": 4.367
+   },
+   {
+    "w": "isn't",
+    "s": 4.379,
+    "e": 4.583
+   },
+   {
+    "w": "proof",
+    "s": 4.595,
+    "e": 4.86
+   },
+   {
+    "w": "of",
+    "s": 4.872,
+    "e": 4.956
+   },
+   {
+    "w": "safety",
+    "s": 4.968,
+    "e": 5.449
+   },
+   {
+    "w": "This",
+    "s": 5.795,
+    "e": 6.036
+   },
+   {
+    "w": "test",
+    "s": 6.048,
+    "e": 6.348
+   },
+   {
+    "w": "uses",
+    "s": 6.36,
+    "e": 6.637
+   },
+   {
+    "w": "one",
+    "s": 6.649,
+    "e": 6.865
+   },
+   {
+    "w": "small",
+    "s": 6.877,
+    "e": 7.249
+   },
+   {
+    "w": "open",
+    "s": 7.262,
+    "e": 7.49
+   },
+   {
+    "w": "model",
+    "s": 7.502,
+    "e": 7.814
+   },
+   {
+    "w": "so",
+    "s": 8.127,
+    "e": 8.223
+   },
+   {
+    "w": "your",
+    "s": 8.235,
+    "e": 8.367
+   },
+   {
+    "w": "assistant",
+    "s": 8.379,
+    "e": 8.836
+   },
+   {
+    "w": "may",
+    "s": 8.848,
+    "e": 8.992
+   },
+   {
+    "w": "behave",
+    "s": 9.004,
+    "e": 9.401
+   },
+   {
+    "w": "differently",
+    "s": 9.413,
+    "e": 9.894
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|It catches hidden text, not persuasive text you can see, and a clean scan isn't proof of safety. This test uses one small open model, so your assistant may behave differently."
+ },
+ "close": {
+  "file": "audio/close.mp3",
+  "text": "Undertext shows you what a message says to your AI, before you hand it over.",
+  "duration": 4.128,
+  "words": [
+   {
+    "w": "Undertext",
+    "s": 0.1,
+    "e": 0.569
+   },
+   {
+    "w": "shows",
+    "s": 0.581,
+    "e": 0.797
+   },
+   {
+    "w": "you",
+    "s": 0.809,
+    "e": 0.881
+   },
+   {
+    "w": "what",
+    "s": 0.893,
+    "e": 1.001
+   },
+   {
+    "w": "a",
+    "s": 1.013,
+    "e": 1.049
+   },
+   {
+    "w": "message",
+    "s": 1.062,
+    "e": 1.47
+   },
+   {
+    "w": "says",
+    "s": 1.482,
+    "e": 1.735
+   },
+   {
+    "w": "to",
+    "s": 1.747,
+    "e": 1.831
+   },
+   {
+    "w": "your",
+    "s": 1.843,
+    "e": 1.999
+   },
+   {
+    "w": "AI",
+    "s": 2.011,
+    "e": 2.48
+   },
+   {
+    "w": "before",
+    "s": 2.66,
+    "e": 3.009
+   },
+   {
+    "w": "you",
+    "s": 3.021,
+    "e": 3.117
+   },
+   {
+    "w": "hand",
+    "s": 3.129,
+    "e": 3.321
+   },
+   {
+    "w": "it",
+    "s": 3.333,
+    "e": 3.405
+   },
+   {
+    "w": "over",
+    "s": 3.417,
+    "e": 3.766
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|Undertext shows you what a message says to your AI, before you hand it over."
+ },
+ "credit": {
+  "file": "audio/credit.mp3",
+  "text": "This voice is synthetic, and the project was built with Claude Code.",
+  "duration": 3.912,
+  "words": [
+   {
+    "w": "This",
+    "s": 0.1,
+    "e": 0.376
+   },
+   {
+    "w": "voice",
+    "s": 0.388,
+    "e": 0.689
+   },
+   {
+    "w": "is",
+    "s": 0.701,
+    "e": 0.809
+   },
+   {
+    "w": "synthetic",
+    "s": 0.821,
+    "e": 1.362
+   },
+   {
+    "w": "and",
+    "s": 1.663,
+    "e": 1.711
+   },
+   {
+    "w": "the",
+    "s": 1.723,
+    "e": 1.795
+   },
+   {
+    "w": "project",
+    "s": 1.807,
+    "e": 2.324
+   },
+   {
+    "w": "was",
+    "s": 2.336,
+    "e": 2.456
+   },
+   {
+    "w": "built",
+    "s": 2.468,
+    "e": 2.708
+   },
+   {
+    "w": "with",
+    "s": 2.72,
+    "e": 2.828
+   },
+   {
+    "w": "Claude",
+    "s": 2.84,
+    "e": 3.165
+   },
+   {
+    "w": "Code",
+    "s": 3.177,
+    "e": 3.562
+   }
+  ],
+  "stamp": "en-US-AndrewNeural|+4%|This voice is synthetic, and the project was built with Claude Code."
+ }
+}

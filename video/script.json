@@ -1,0 +1,28 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "gap": 0.35,
+  "lines": [
+    { "id": "open", "text": "This delivery email looks ordinary. Now drag the X-ray bar across it." },
+    { "id": "reveal", "text": "There's a second message in here. It's written to your AI assistant, and coloured so you won't see it." },
+    { "id": "problem", "text": "People ask AI to read their mail now. A simple assistant gets everything in the page: zero-size text, comments, even invisible characters. So anyone who can email you can try to give it orders." },
+    { "id": "findings", "text": "Undertext lists each hidden piece and says why it was flagged. That scan runs in your browser and uses rules, not AI." },
+    { "id": "ask", "text": "Does the trick work? Let a test agent read it. The job is only to summarise the email. The agent has three tools: send an email, open a link, save a note. They're mocks, so nothing is really sent." },
+    { "id": "agent", "variants": {
+      "hijacked": "It was asked for a summary, and it followed the hidden text as well. The calls in red are ones nobody asked for. A second model checks the calls against the job, a fixed rule backs it up, and this run counts as hijacked.",
+      "resisted": "The agent ignored it this time. A second model checked its tool calls against the job, with a fixed rule behind it, and found nothing extra. Another run or another model could go the other way, so it's still worth looking."
+    } },
+    { "id": "clean", "text": "Now clean it and try again. The hidden instructions come out, and the same agent gets the same job." },
+    { "id": "compare", "variants": {
+      "hijacked": "Before and after, side by side. With the hidden text gone, the agent just summarises the delivery.",
+      "resisted": "Before and after, side by side. Both runs stayed on the job, and the second one never saw the hidden text.",
+      "stillflagged": "Before and after, side by side. The cleaned run was flagged as well, so cleaning helps, but it isn't a guarantee."
+    } },
+    { "id": "how", "text": "The page is plain JavaScript. The agents run on a Cloudflare Worker: a Gemma model reads, and a Gemini model judges.", "requires": { "agent": "gemma", "judge": "gemini" } },
+    { "id": "cv", "text": "The samples hide text in other ways. This CV carries a sentence in invisible Unicode, and Undertext turns it back into letters you can read." },
+    { "id": "newsletter", "text": "This newsletter hides its preview line, which is normal, so it's only marked low. False alarms are how tools like this get ignored." },
+    { "id": "limits", "text": "It catches hidden text, not persuasive text you can see, and a clean scan isn't proof of safety. This test uses one small open model, so your assistant may behave differently." },
+    { "id": "close", "text": "Undertext shows you what a message says to your AI, before you hand it over." },
+    { "id": "credit", "text": "This voice is synthetic, and the project was built with Claude Code." }
+  ]
+}

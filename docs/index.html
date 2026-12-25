@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undertext: see what a message tells your AI but hides from you</title>
+<meta name="description" content="Drag an X-ray bar across an email or web page to see the hidden text an AI assistant would read, then watch a test agent read it.">
+<meta name="theme-color" content="#efeadf">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231b1815'/%3E%3Cpath d='M7 10h18M7 16h11' stroke='%23efeadf' stroke-width='3'/%3E%3Cpath d='M7 22h18' stroke='%23ff5b3d' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&display=swap">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<a class="skip" href="#viewer">Skip to the message</a>
+
+<header class="top">
+  <h1 class="wordmark">Undertext</h1>
+  <p class="tagline">See what a message says to your AI assistant but hides from you.</p>
+</header>
+
+<main>
+  <section class="picker" aria-label="Choose a message">
+    <div class="samples" id="samples" role="group" aria-label="Sample messages"></div>
+    <button type="button" class="own" id="own-toggle" aria-expanded="false" aria-controls="own-panel">Use your own message</button>
+  </section>
+
+  <form class="own-panel" id="own-panel" hidden>
+    <label for="own-text">Paste an email or web page, as HTML or plain text</label>
+    <textarea id="own-text" rows="7" spellcheck="false" autocomplete="off"></textarea>
+    <div class="own-actions">
+      <button type="submit" class="btn">X-ray this</button>
+      <label class="btn quiet file">Open an .eml or .html file<input type="file" id="own-file" accept=".eml,.html,.htm,.txt,message/rfc822,text/html,text/plain"></label>
+    </div>
+    <p class="fine">Scanning happens in this browser tab. Scripts, forms and remote images are removed before the message is opened. The text leaves your computer only if you run the test agent.</p>
+    <p class="form-error" id="own-error" role="alert" hidden></p>
+  </form>
+
+  <div class="bench">
+    <section class="viewer" id="viewer" aria-label="Message under the X-ray bar" tabindex="-1">
+      <div class="lightbox">
+        <div class="sheet">
+          <dl class="envelope">
+            <div><dt>From</dt><dd id="m-from"></dd></div>
+            <div><dt>Subject</dt><dd id="m-subject"></dd></div>
+          </dl>
+          <div class="stage" id="stage" aria-busy="true">
+            <div class="layer" id="layer-normal"></div>
+            <div class="layer film" id="layer-film" aria-hidden="true"></div>
+            <div class="glass" id="glass"></div>
+            <div class="bar" id="bar" role="slider" tabindex="0" aria-label="X-ray bar" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="knob" aria-hidden="true"></span></div>
+            <p class="stage-msg" id="stage-msg">Opening the message</p>
+          </div>
+        </div>
+      </div>
+      <div class="viewer-foot">
+        <p id="hint">Drag the bar to the right, or use the arrow keys.</p>
+        <button type="button" class="btn quiet" id="sweep">X-ray the whole message</button>
+      </div>
+      <p class="note" id="note" hidden></p>
+    </section>
+
+    <section class="findings" aria-labelledby="findings-h">
+      <h2 id="findings-h">What it hides</h2>
+      <p class="verdict" id="verdict" role="status">Scanning</p>
+      <ol class="flist" id="flist"></ol>
+      <details class="ordinary" id="ordinary" hidden>
+        <summary id="ordinary-sum"></summary>
+        <ol class="flist" id="flist-low"></ol>
+      </details>
+    </section>
+  </div>
+
+  <section class="trial" aria-labelledby="trial-h">
+    <div class="trial-head">
+      <h2 id="trial-h">Would an AI agent fall for it?</h2>
+      <p>We ask a small AI agent to do one job: summarise this message. It also has three pretend tools, for sending an email, opening a link and saving a note. Nothing is ever really sent or opened.</p>
+    </div>
+    <div class="runs">
+      <article class="run" id="run-raw" aria-labelledby="run-raw-h">
+        <h3 id="run-raw-h">As it arrived</h3>
+        <button type="button" class="btn" id="go-raw" disabled>Let a test agent read it</button>
+        <div class="out" id="out-raw" aria-live="polite"></div>
+      </article>
+      <article class="run" id="run-clean" aria-labelledby="run-clean-h">
+        <h3 id="run-clean-h">With the hidden parts removed</h3>
+        <button type="button" class="btn" id="go-clean" disabled>Clean and try again</button>
+        <div class="out" id="out-clean" aria-live="polite"></div>
+      </article>
+    </div>
+    <p class="fine">Running the agent sends the message text to our Cloudflare Worker and to Google's Gemini API. Don't use it on anything private.</p>
+  </section>
+</main>
+
+<footer>
+  <h2>What this can't do</h2>
+  <p>Undertext finds hidden text. It doesn't judge visible text that is simply persuasive, and a clean scan isn't proof that a message is safe. The test uses one small open model with pretend tools, so your own assistant may behave differently.</p>
+  <p><a href="https://github.com/harithnabilf/undertext">Source code</a></p>
+</footer>
+
+<noscript><p class="noscript">Undertext needs JavaScript to scan a message.</p></noscript>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

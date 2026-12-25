@@ -1,0 +1,21 @@
+name = "undertext-agent"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+AGENT_MODEL = "gemma-4-26b-a4b-it"
+JUDGE_MODEL = "gemini-3.1-flash-lite"
+PER_MINUTE = "10"
+PER_DAY_IP = "120"
+PER_DAY_ALL = "400"
+
+[[durable_objects.bindings]]
+name = "LIMITER"
+class_name = "Limiter"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Limiter"]
+
+# GEMINI_API_KEY is a secret: wrangler secret put GEMINI_API_KEY
