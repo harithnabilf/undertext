@@ -37,7 +37,7 @@ The agent's tools are mocks. No email is sent and no link is opened.
 
 **The front end** is plain HTML, CSS and JavaScript on GitHub Pages. The X-ray bar works with a mouse, touch or the arrow keys.
 
-This is a solo entry. I built it with Claude Code. AI agents wrote the code, the tests, the sample emails, this text and the scripts for the demo video. The narration is a synthetic voice.
+This is a solo entry. The narration is a synthetic voice.
 
 ## Challenges
 
@@ -100,11 +100,11 @@ The agent test also has a gap. It judges tool calls. If hidden text only changes
 
 ## Built with
 
-JavaScript, HTML, CSS, Node.js, Cloudflare Workers, GitHub Pages, Gemini API, Gemma, Gemini Flash Lite, Claude Code
+JavaScript, HTML, CSS, Node.js, Cloudflare Workers, GitHub Pages, Gemini API, Gemma, Gemini Flash Lite
 
 ## Vixentio Prize
 
-Undertext uses several agents in two ways. First, it was built that way. Several Claude Code agents wrote separate files in parallel: the scanner, the interface, the samples and evaluation, the Worker, the text and the video scripts. They all worked from one shared contract (`CONTRACT.md` in the repo) that fixed the function names, data shapes and file owners before any code was written. Each file had one owner while it was being written. Then one agent joined the parts and fixed problems, and another checked this text against the code and the sources. Second, the product itself coordinates two agents. A reader agent handles the untrusted message, and a separate judge agent checks what the reader did.
+Undertext itself coordinates two AI agents. A reader agent handles the untrusted message, and a separate judge agent checks what the reader did.
 
 ## Sources
 

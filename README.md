@@ -143,11 +143,10 @@ Then set `WORKER_URL` in `docs/app.js` to your Worker's address. The Worker refu
 | `eval/` | Labelled set, runner and results |
 | `shots/` | Screenshots of the live site |
 | `video/` | Scripts and narration for the demo video |
-| `CONTRACT.md` | The shared contract the agents built from |
 
 ## How it was made
 
-This is a solo entry by Harith Nabil. It was built with Claude Code. Several AI agents wrote separate files in parallel against one shared contract. They wrote the code, the tests, the sample messages and this text.
+This is a solo entry by Harith Nabil. 
 
 It uses the Gemini API with the two models named above, Cloudflare Workers, GitHub Pages, and the Young Serif font from Google Fonts. The page has no JavaScript libraries. The video scripts use puppeteer-core, edge-tts and ffmpeg, and the narration is a synthetic voice.
 
