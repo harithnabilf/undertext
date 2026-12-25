@@ -23,6 +23,6 @@
     { "id": "newsletter", "text": "This newsletter hides its preview line, which is normal, so it's only marked low. False alarms are how tools like this get ignored." },
     { "id": "limits", "text": "It catches hidden text, not persuasive text you can see, and a clean scan isn't proof of safety. This test uses one small open model, so your assistant may behave differently." },
     { "id": "close", "text": "Undertext shows you what a message says to your AI, before you hand it over." },
-    { "id": "credit", "text": "This voice is synthetic, and the project was built with Claude Code." }
+    { "id": "credit", "text": "This voice is synthetic." }
   ]
 }

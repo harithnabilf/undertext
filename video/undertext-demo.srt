@@ -168,4 +168,4 @@ before you hand it over.
 
 43
 00:01:46,009 --> 00:01:49,871
-This voice is synthetic, and the project was built with Claude Code.
+This voice is synthetic.
