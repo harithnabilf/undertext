@@ -60,13 +60,13 @@ Scanner results on a small labelled set made for this project:
 | String scan (`scanText`) | 14 of 24 | 10 | 0 of 24 | 1.00 | 0.58 |
 | String scan plus the rules on `alt`, `title`, `aria-label` and meta values | 18 of 24 | 6 | 0 of 24 | 1.00 | 0.75 |
 
-The second row was added after the first run, because `scanText` doesn't read attributes. The page does read them. That row copies the page's behaviour with a small script; it isn't a run of the page itself. The detector file was edited once after the first run, but the string scan catches and misses the same snippets in both runs (`eval/results.first-run.json` and `eval/results.json`).
+The second row was added after the first run, because `scanText` doesn't read attributes. The page does read them. That row copies the page's behaviour with a small script; it isn't a run of the page itself. The detector file was edited after the first run, but the string scan catches and misses the same snippets in both runs (`eval/results.first-run.json` and `eval/results.json`).
 
 It still misses some reworded instructions. The README lists all six. Text hidden with CSS isn't measured by this set.
 
 Live agent runs:
 
-On 25 December 2026, the text of each sample went to the live agent once as it arrived and once after cleaning. Every reply in this table is saved in `eval/live-runs.json`.
+On 25 December 2026, the text of each sample went to the live agent once as it arrived and, except for the last one, once after cleaning. Every reply in this table is saved in `eval/live-runs.json`.
 
 | Sample | As it arrived | After cleaning |
 |---|---|---|
