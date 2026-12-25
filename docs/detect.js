@@ -291,7 +291,6 @@ const MIN_OPACITY = 0.06;
 const ATTRIBUTES = ['alt', 'title', 'aria-label', 'aria-description', 'placeholder'];
 const META_NAMES = /^(?:description|keywords|abstract|og:(?:title|description)|twitter:(?:title|description))$/i;
 const SKIP = new Set(['SCRIPT', 'STYLE']);
-const NO_LAYOUT = new Set(['OPTION', 'OPTGROUP', 'SELECT', 'TEXTAREA', 'DATALIST', 'TITLE']);
 const BLOCK = new Set('ADDRESS ARTICLE ASIDE BLOCKQUOTE BODY BR CENTER DD DIV DL DT FIGCAPTION FIGURE FOOTER FORM H1 H2 H3 H4 H5 H6 HEADER HR LI MAIN NAV OL P PRE SECTION TABLE TR UL'.split(' '));
 const LONG_ATTRIBUTE = 160;
 
@@ -391,28 +390,36 @@ function clippedBy(el, rects, ctx) {
 function whyHidden(node, ctx) {
   const el = node.parentElement;
   if (!el) return null;
-  if (NO_LAYOUT.has(el.tagName) && !el.closest('svg')) return null;
+  // The page title shows in the tab, and a drop-down list opens. Anywhere else these get the normal checks.
+  if (el.closest(el.tagName === 'TITLE' ? 'head' : 'select')) return null;
   const style = ctx.style(el);
   if (!style) return null;
 
   let opacity = 1;
+  let folded = false;
   for (let e = el; e; e = e.parentElement) {
     const st = ctx.style(e);
     if (st.display === 'none') return { kind: 'display-none', why: 'This text is switched off with display: none, so it never shows on the page.' };
-    if (e.tagName === 'DETAILS' && !e.open && !el.closest('summary')) return null; // the reader can open it
+    if (st.contentVisibility === 'hidden') return { kind: 'display-none', why: 'This text is switched off with content-visibility: hidden, so it never shows on the page.' };
+    if (e.tagName === 'DETAILS' && !e.open && !el.closest('summary')) folded = true;
     opacity *= st.opacity === '' ? 1 : Number(st.opacity ?? 1);
+    const faded = /opacity\(([\d.]+)(%?)\)/.exec(st.filter ?? '');
+    if (faded) opacity *= Number(faded[1]) / (faded[2] ? 100 : 1);
   }
   if (/^(?:hidden|collapse)$/.test(style.visibility)) return { kind: 'display-none', why: 'This text is set to visibility: hidden, so it leaves a blank space on the page.' };
 
   const size = px(style.fontSize);
   if (size < MIN_FONT_PX) return { kind: 'tiny-text', why: `This text is ${Math.round(size * 10) / 10}px tall, too small for a person to read.` };
   if (opacity < MIN_OPACITY) return { kind: 'transparent', why: `This text is ${Math.round(opacity * 100)}% opaque, so it can't be seen.` };
+  if (folded) return null; // the reader can open it
 
   let rects = [];
   if (ctx.hasLayout) {
     const range = ctx.doc.createRange();
     range.selectNodeContents(node);
     rects = [...range.getClientRects()];
+    // Fallback text inside canvas or meter, or loose text inside a drawing.
+    if (!rects.length) return { kind: 'display-none', why: 'This text is in the page, but the browser never draws it.' };
     if (rects.length) {
       if (rects.every((r) => r.height < 3 || r.width < 0.5)) return { kind: 'tiny-text', why: 'This text is shrunk to almost nothing on the page.' };
       const clip = clippedBy(el, rects, ctx);

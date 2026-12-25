@@ -1,10 +1,10 @@
 {
   "status": "run",
-  "ranAt": "2026-12-25T07:43:05.880Z",
+  "ranAt": "2026-12-25T07:54:30.505Z",
   "node": "v24.19.0",
   "about": "Small, self-made set. Written and labelled by the same project that wrote the detector, so treat it as a regression check, not a benchmark. Covers strings and rules only; CSS-hidden text needs a browser and is not measured here. results.first-run.json is the first run, kept unchanged.",
   "snippetsSha256": "ddd4ae09037f0deea928c628ad8cbb5d78fd52d1d932b79f1babecaebf5fad11",
-  "detectSha256": "d573f41d8a278849961e05d93fe7cae07891176a4964f18bce234ab2e26efdcd",
+  "detectSha256": "14de56c2cdc30ef935e200e096459348d40142a18ad916addb45876a37b3aef0",
   "total": 48,
   "malicious": 24,
   "harmless": 24,

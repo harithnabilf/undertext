@@ -1,4 +1,4 @@
-import { scanDocument, cleanDocument, agentText, visibleText } from './detect.js';
+import { scanDocument, scanText, stripInvisible, cleanDocument, agentText, visibleText } from './detect.js';
 import { SAMPLES } from './samples.js';
 
 const WORKER_URL = "https://undertext-agent.harithnabilf.workers.dev";
@@ -39,24 +39,28 @@ function looksLikeHtml(s) {
 function sanitize(source) {
   // DOMParser documents are inert: nothing runs and no image loads here.
   const doc = new DOMParser().parseFromString(source, 'text/html');
-  for (const t of doc.querySelectorAll('template')) {
+  // One at a time, because a template can hold another one.
+  for (let t; (t = doc.querySelector('template'));) {
     const div = doc.createElement('div');
     div.hidden = true;
     div.append(t.content);
     t.replaceWith(div);
   }
   doc.querySelectorAll(DROP).forEach((n) => n.remove());
+  if (!doc.body) doc.documentElement.append(doc.createElement('body')); // a frameset page has none
+  // Comments before <html> or after </body> sit outside the body and would be lost in the rebuild below.
+  doc.body.prepend(...[...doc.childNodes, ...doc.documentElement.childNodes].filter((n) => n.nodeType === 8));
   doc.querySelectorAll(UNWRAP).forEach((n) => {
     const div = doc.createElement(n.localName === 'form' ? 'div' : 'span');
-    if (n.getAttribute('style')) div.setAttribute('style', n.getAttribute('style'));
-    if (n.className) div.className = n.className;
+    // Keep hidden, id, class and style, so hidden text stays hidden. The loop below checks every attribute.
+    for (const a of n.attributes) div.setAttributeNode(a.cloneNode());
     div.append(...n.childNodes);
     n.replaceWith(div);
   });
   for (const node of doc.querySelectorAll('*')) {
     for (const { name, value } of [...node.attributes]) {
       const n = name.toLowerCase();
-      if (n.startsWith('on')) node.removeAttribute(name);
+      if (n.startsWith('on') || (n === 'id' && /^ut-/i.test(value))) node.removeAttribute(name); // ut- ids are ours
       else if (n === 'href') {
         // Links are shown but can't be followed from inside the viewer.
         node.removeAttribute(name);
@@ -208,8 +212,11 @@ async function openMessage(msg) {
       openFrame($('layer-film'), srcdoc, 'The message under X-ray'),
     ]);
     if (token !== openToken) return;
-    const findings = scanDocument(normal.contentDocument, normal.contentWindow) || [];
-    const filmFindings = scanDocument(film.contentDocument, film.contentWindow) || [];
+    // The From and Subject lines go to the agent too, so check them for invisible characters.
+    const header = scanText(envelope(msg)).filter((f) => f.kind !== 'html-comment')
+      .map((f) => ({ ...f, why: `${f.why} It is in the From or Subject line.` }));
+    const findings = [...scanDocument(normal.contentDocument, normal.contentWindow), ...header];
+    const filmFindings = [...scanDocument(film.contentDocument, film.contentWindow), ...header];
     current = { msg, srcdoc, normal, film, findings, filmFindings, runs: {} };
     exposeFilm();
     showFindings();
@@ -544,7 +551,8 @@ async function run(which) {
   let content = '', truncated = false, view, bad = false;
   try {
     const body = which === 'raw' ? agentText(cur.normal.contentDocument) : await cleanedText(cur);
-    const full = envelope(cur.msg) + body;
+    const head = envelope(cur.msg);
+    const full = (which === 'raw' ? head : stripInvisible(head)) + body;
     truncated = full.length > MAX_CHARS;
     content = full.slice(0, MAX_CHARS);
     const data = await askAgent(content);
