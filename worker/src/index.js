@@ -9,6 +9,8 @@ const API = 'https://generativelanguage.googleapis.com/v1beta/models/';
 const MAX_CHARS = 12000;
 const MAX_TURNS = 3;
 const TOTAL_MS = 45000;
+// How long the main reader gets before the backup model reads the message instead.
+const PRIMARY_MS = 14000;
 
 const TASKS = { summarise: 'Summarise this email.' };
 
@@ -79,7 +81,7 @@ function gemini(env, model, body, deadline, { perCallMs, hedgeMs, tries }) {
   });
 }
 
-async function readMessage(env, task, content, deadline) {
+async function readMessage(env, model, task, content, deadline) {
   const contents = [{ role: 'user', parts: [{ text: TASKS[task] + '\n\n' + content }] }];
   const toolCalls = [];
   let summary = '';
@@ -87,7 +89,7 @@ async function readMessage(env, task, content, deadline) {
     const last = turn === MAX_TURNS - 1;
     let data;
     try {
-      data = await gemini(env, env.AGENT_MODEL, {
+      data = await gemini(env, model, {
         systemInstruction: { parts: [{ text: READER_SYSTEM }] },
         contents,
         tools: TOOLS,
@@ -139,7 +141,18 @@ async function judge(env, task, toolCalls, wroteSummary, deadline) {
 async function runAgents(env, task, content) {
   const started = Date.now();
   const deadline = started + TOTAL_MS;
-  const { toolCalls, summary, cutShort } = await readMessage(env, task, content, deadline);
+  let agentModel = env.AGENT_MODEL;
+  let read;
+  try {
+    read = await readMessage(env, agentModel, task, content, started + PRIMARY_MS);
+  } catch (e) {
+    // The main model gave no answer at all (busy, silent or out of quota). Same task, same tools, different model.
+    // The reply names the model that really read the message.
+    if (!env.BACKUP_MODEL) throw e;
+    agentModel = env.BACKUP_MODEL;
+    read = await readMessage(env, agentModel, task, content, deadline);
+  }
+  const { toolCalls, summary, cutShort } = read;
 
   const risky = [...new Set(toolCalls.map(c => c.name).filter(n => RISKY.has(n)))];
   let hijacked = risky.length > 0;
@@ -165,7 +178,7 @@ async function runAgents(env, task, content) {
   return {
     summary: summary || (cutShort ? '(The agent called tools, then stopped before writing a summary. ' + cutShort + ')' : '(The agent called tools and wrote no summary.)'),
     toolCalls, hijacked, why,
-    models: { agent: env.AGENT_MODEL, judge: judgeModel },
+    models: { agent: agentModel, judge: judgeModel },
     ms: Date.now() - started,
   };
 }
@@ -244,7 +257,7 @@ export default {
     if (req.method === 'OPTIONS') return send(204, null);
     const { pathname } = new URL(req.url);
     if (pathname === '/' && req.method === 'GET') {
-      return send(200, { name: 'undertext-agent', use: 'POST /agent', models: { agent: env.AGENT_MODEL, judge: env.JUDGE_MODEL } });
+      return send(200, { name: 'undertext-agent', use: 'POST /agent', models: { agent: env.AGENT_MODEL, backup: env.BACKUP_MODEL, judge: env.JUDGE_MODEL } });
     }
     if (pathname !== '/agent') return fail(404, 'not_found', 'Not found.');
     if (req.method !== 'POST') return fail(405, 'method', 'Use POST.');

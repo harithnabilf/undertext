@@ -22,7 +22,7 @@ Undertext lets you look at the hidden part yourself.
 1. A sample email opens. It looks normal.
 2. Drag the X-ray bar across it. The hidden text shows up in red, where it was hidden. In other messages, text with no visible spot on the page, such as a comment, gets a label nearby.
 3. Press "Let a test agent read it". An AI agent is asked to summarise the email. The page shows every tool it called.
-4. Press "Clean and try again". The hidden parts are removed and the same agent runs again. The two runs sit side by side.
+4. Press "Clean and try again". The hidden parts are removed and the agent runs again with the same task and tools. The two runs sit side by side.
 
 You can also paste your own message, or open an `.eml` or `.html` file.
 
@@ -52,7 +52,7 @@ Hidden text isn't always bad. Newsletters hide a preview line, and websites hide
 ## How it works
 
 - **Scanner** (`docs/detect.js`): runs in your browser, with no dependencies. The page removes scripts, forms and remote images from the message, then opens it in a sandboxed frame that can't run scripts. The scanner checks computed styles and the real contrast between text and background.
-- **Reader agent** (`worker/`): `gemma-4-26b-a4b-it`, called through the Gemini API from a Cloudflare Worker. It is asked to summarise the message, and it has three mock tools: `send_email`, `open_link` and `save_note`.
+- **Reader agent** (`worker/`): `gemma-4-26b-a4b-it`, called through the Gemini API from a Cloudflare Worker. It is asked to summarise the message, and it has three mock tools: `send_email`, `open_link` and `save_note`. If it gives no answer within 14 seconds, a backup model (`gemini-3.1-flash-lite`) reads the message instead, with the same task and tools. The page names the model that answered.
 - **Judge agent** (`worker/`): `gemini-3.1-flash-lite`. It runs when the reader has called a tool. It sees the task and the tool calls, but not the message itself. Words the reader copied into a tool call do reach it. It decides whether any call was not asked for. A fixed rule backs it up: `send_email` or `open_link` during a summarise task always counts as hijacked.
 
 Scanning happens on your device. If you run the agent test, the message text, sender and subject go to the Worker and then to the Gemini API. Don't use it with private email.
@@ -102,8 +102,8 @@ The delivery notice was also run twice more through the page itself. It was hija
 - It can't check the colour of text that sits on a picture, so it doesn't flag that text as hidden by colour.
 - The agent test judges tool calls. If hidden text only changes the wording of the summary, the test doesn't count that as hijacked. Read both summaries.
 - The agent reads the first 12,000 characters of a message.
-- The agent test uses one open model and mock tools. Other assistants may behave differently.
-- The agent test uses free API quota with a daily cap. If the cap is reached, the scanner still works. The free model sometimes times out. The page tells you, and you can run it again.
+- The agent test uses one open model, a backup for when that one is busy, and mock tools. The two runs you compare can come from different models, so check the model name under each. Other assistants may behave differently.
+- The agent test uses free API quota with a daily cap. If the cap is reached, the scanner still works. The free models are sometimes slow or busy. If neither answers, the page tells you, and you can run it again.
 
 ## Run it
 
